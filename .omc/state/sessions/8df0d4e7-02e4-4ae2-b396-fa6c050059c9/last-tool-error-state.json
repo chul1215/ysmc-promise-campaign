@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"cat ~/.netlify/config.json 2>/dev/null | python3 -c \\\"import sys,json; d=json.load(sys.stdin); u=d.get('users',{}); print('계정 수:', len(u)); [print(' -', v.get('name'), v.get('email'), '| t...",
+  "error": "Exit code 1\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/__init__.py\", line 293, in load\n    return loads(fp.read(),\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n  File \"/Library/Developer/CommandLineTools/Library/Frame...",
+  "timestamp": "2026-06-30T23:51:52.487Z",
+  "retry_count": 1
+}
